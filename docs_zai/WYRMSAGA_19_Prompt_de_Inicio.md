@@ -37,7 +37,7 @@ Empieza ahora. No pares hasta cumplir la lista de aceptación del documento 17.
 
 ## Si se detiene (pegar tal cual)
 ```
-No preguntes. No digas que falta material: el zip ya lo traía. Lee STATE.md + docs 17 y 18, aplica fallbacks si hace falta, continúa sin rehacer lo terminado y no pares hasta la lista de aceptación. Prueba en viewport móvil y escritorio.
+No preguntes. No digas que falta material: el repo ya lo traía. Lee STATE.md + docs 17 y 18, aplica fallbacks si hace falta, continúa sin rehacer lo terminado y no pares hasta la lista de aceptación. Prueba en viewport móvil y escritorio.
 ```
 
 ## Pasada mobile/PWA
