@@ -1,7 +1,7 @@
-# WYRMSAGA · 00 · Dirección creativa (decisiones del director)
+﻿# WYRMSAGA · 00 · Dirección creativa (decisiones del director)
 
 Título provisional: **WYRMSAGA — Cacería de Dragones** (comprobar disponibilidad del nombre antes de publicar).
-Estas son las decisiones que fijan el arte y el diseño. Z.ai ejecuta; aquí se decide qué se hace y por qué.
+Estas son las decisiones que fijan el arte y el diseño. el entorno de build ejecuta; aquí se decide qué se hace y por qué.
 
 ## 1. Qué es
 Un auto-battler de cartas para móvil y escritorio. Forjas una compañía en una tienda, la colocas en el tablero y tus cartas **saltan** sobre las rivales. Cada tres rondas la compañía se enfrenta a un **dragón colosal** (la Cacería) que se derrota atacando sus partes.
@@ -40,7 +40,7 @@ Mundo: **el Tomo de las Sagas**. Cada facción es una saga distinta del libro. E
 
 Cada saga tiene 12 criaturas en el juego completo, de las que **8 se ilustran en la primera tanda**, de nivel 1 a 5. La de nivel 5 es siempre el **dragón de la saga** (un dragón joven jugable, distinto del dragón jefe colosal).
 
-## 5. Combate y modos (resumen; el detalle va en el pack para z.ai)
+## 5. Combate y modos (resumen; el detalle va en el pack para el entorno de build)
 - **Tres formas de combatir, a elegir:** Automático, Táctico (eliges objetivo de cada salto) e Intervención (maná para 1-2 hechizos o la habilidad del héroe).
 - **Modos:** Liga (rivales grabados, ranking por cohortes, con Neon), Cacería (aventura por mapa de rutas contra los dragones), Reto diario, Locura (reglas aleatorias), Entrenamiento contra IA, Duelo de amigos asíncrono, y Directo (evento de fin de semana).
 - **Tienda:** dos pisos. Altillo con una carta potente cuyo precio baja cada ronda sin comprador.
@@ -52,10 +52,10 @@ Cada saga tiene 12 criaturas en el juego completo, de las que **8 se ilustran en
 |---|---|---|
 | Ilustración de cartas, héroes, hechizos, reliquias | Pintura 2D | ChatGPT (guía en `Arte_ChatGPT`) |
 | Dragones jefe | Pintura de escena, 4 estados (reposo, ataque, herido, caído) + bucles de vídeo | ChatGPT + Grok |
-| Marcos, runas, iconos, interfaz | Por código (vectorial) con efectos de brillo | z.ai |
-| Tablero | Mesa 2.5D con cámara inclinada, niebla y partículas | z.ai (Three.js) |
-| Cartas | Planos 3D que se inclinan, brillan (foil) y saltan con sombra | z.ai |
-| Dados, cofres y monedas | Los pocos modelos 3D que se aprovechan de la biblioteca descargada | z.ai |
+| Marcos, runas, iconos, interfaz | Por código (vectorial) con efectos de brillo | el entorno de build |
+| Tablero | Mesa 2.5D con cámara inclinada, niebla y partículas | el entorno de build (Three.js) |
+| Cartas | Planos 3D que se inclinan, brillan (foil) y saltan con sombra | el entorno de build |
+| Dados, cofres y monedas | Los pocos modelos 3D que se aprovechan de la biblioteca descargada | el entorno de build |
 | Vídeos | ~20 clips: jefe nuevo, jefe caído, subir de rango, dragón legendario | Grok |
 
 **Del 3D descargado se usa solo:** los dados D6/D20, los cofres con tapa animable y las monedas. Todo lo demás queda archivado en `3d`. El 3D se usa donde luce (mesa, cartas, dados), no para los dragones.
@@ -69,5 +69,5 @@ Gratis al lanzar. Después, anuncios de vídeo opcionales a cambio de recompensa
 ## 9. Qué ocurre ahora
 1. Generar el arte con ChatGPT siguiendo `Arte_ChatGPT/ARTE_00` y los lotes por saga.
 2. Pasarme las primeras imágenes para validar el estilo antes de generar las 130.
-3. Yo escribo el pack de documentos para z.ai, con las imágenes ya nombradas.
+3. Yo escribo el pack de documentos para el entorno de build, con las imágenes ya nombradas.
 4. Elegir los modelos 3D mínimos (dados, cofres, monedas) y la carpeta de entrega.
