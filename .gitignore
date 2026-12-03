@@ -53,3 +53,6 @@ local-*
 .z-ai-config
 prompt
 /skills/
+
+src/generated/
+
